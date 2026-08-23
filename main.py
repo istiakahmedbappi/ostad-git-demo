@@ -1,1 +1,5 @@
 print("Hello, World!")
+print("This is a sample Python script.")
+print("It demonstrates basic print statements.")
+print("You can add more functionality as needed.")
+print("Feel free to modify this script to suit your needs.")
